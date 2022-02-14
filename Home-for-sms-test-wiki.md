@@ -6,4 +6,7 @@ To assess utility of github's wiki
 
 `This is some code`
 
-sms Last Modified: 2022-02-14
+***
+URI: https://github.com/ssilcot/sms-test/wiki/Home-for-sms-test-wiki
+
+Last Modified: 2022-02-14
